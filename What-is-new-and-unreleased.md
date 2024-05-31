@@ -71,8 +71,22 @@ Here is simple example how can it look like with almost all new features like De
 
 Here we can see 'repo-other-4' being in Deep Manifest, but it also is in the Future Manifest. While 'repo-other-5' is in Future Manifest, but not in Deep Manifest.
 
-Also you can see, that 'manifest' repository is on 'test' branch currently and also in Deep Manifest and in Future Manifest as well. Thus we may ignore red warning "(excepted: master)" as 'manifest' repository will going to change to 'test' branch anyway.
+Also you can see, that 'manifest' repository is on 'test' branch currently and also in Deep Manifest and in Future Manifest as well. Thus we may ignore red warning "(excepted: master)" as 'manifest' repository will going to change to 'test' brnoanch anyway.
 
 Future Manifest description with '( master << ::: )' means that previously there was no such repository, but after the `tsrc sync` (without any limiting options) there will be on the branch of 'master'.
 
 One more thing to show here is that Deep Manifest block is always grouped together. This is not accident, this is intentional so that it still has a feel like real block. 
+
+### Added paramters
+
+#### `tsrc status`
+
+* '--no-dm': disable Deep Manifest related stuff to display
+* '--no-fm': disable Future Manifest related stuff to display
+* '--no-mm': disable Manifest Marker to display
+* '--same-fm': disable always updating Future Manifest's file if possible. This means to allow using buffered version. This can speed-up processing of command.
+
+#### `tsrc sync`
+
+* '--no-update-config': when new version/branch of Manifest does not have same Groups defined, it can cause a problem. Thus by default such Groups are updated to config. Using this option such operation will be disabled, so you can expect error if there is some problem with Groups. This option only takes effect when '--no-update-manifest' is not provided.
+* '--ignore-missing-groups': when there are some Groups provided with '--groups' and some (if not all) are not found in new version/branch of Manifest, it gets silently ignored and synchronization will try to complete simply without them.
