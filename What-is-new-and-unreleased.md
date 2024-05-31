@@ -81,18 +81,18 @@ This table is adhering colors as much as possible, while reasonably aggregating 
 
 #### Added config file item
 
-* 'manifest_branch_0': in conjunction with 'manifest_branch' is used to detect the state when we are in process of Manifest branch change. When there is old Workspace config that does not have such item, it gets set to same value as 'manifest_branch'. Thus no breaking changes will be introduced.
+* 'manifest_branch_0': in conjunction with 'manifest_branch' is used to detect the state when we are in process of Manifest branch change. When there is old Workspace config that does not have such item, it gets set to same value as 'manifest_branch'. Thus no forward breaking changes will be introduced.
 
 ### Simple example
 
 Here is simple example how can it look like with almost all new features like Deep Manifest, Future Manifest and Manifest Marker at the same time:
 ![tsrc_status__almost_all_1](https://github.com/lomnido/tsrc/assets/135008914/ca777acd-64cb-4eb8-bebf-e701f481c0fd)
 
-Here we can see 'repo-other-4' being a Deep Manifest leftover, but it also has in Future Manifest description. While 'repo-other-5' is Future Manifest leftover, but no Deep Manifest description.
+Here we can see 'repo-other-4' being a Deep Manifest leftover, but it also has Future Manifest description. While 'repo-other-5' is Future Manifest leftover, but no Deep Manifest description.
 
 Note: Future Manifest leftovers cannot have Deep Manifest description as in such case it will become Deep Manifest leftovers with Future Manifest description.
 
-Also you can see, that 'manifest' repository is on 'test' branch currently and also in Deep Manifest and in Future Manifest as well. Thus we may ignore red warning "(excepted: master)" as 'manifest' repository will going to change to 'test' brnoanch anyway.
+Also you can see, that 'manifest' repository is on 'test' branch currently and also in Deep Manifest and in Future Manifest as well. Thus we may ignore red warning "(excepted: master)" as 'manifest' repository will going to change to 'test' branch anyway.
 
 Future Manifest description with '( master << ::: )' means that previously there was no such repository, but after the `tsrc sync` (without any limiting options) there will be on the branch of 'master'.
 
