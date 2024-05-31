@@ -88,7 +88,9 @@ This table is adhering colors as much as possible, while reasonably aggregating 
 Here is simple example how can it look like with almost all new features like Deep Manifest, Future Manifest and Manifest Marker at the same time:
 ![tsrc_status__almost_all_1](https://github.com/lomnido/tsrc/assets/135008914/ca777acd-64cb-4eb8-bebf-e701f481c0fd)
 
-Here we can see 'repo-other-4' being in Deep Manifest, but it also is in the Future Manifest. While 'repo-other-5' is in Future Manifest, but not in Deep Manifest.
+Here we can see 'repo-other-4' being a Deep Manifest leftover, but it also has in Future Manifest description. While 'repo-other-5' is Future Manifest leftover, but no Deep Manifest description.
+
+Note: Future Manifest leftovers cannot have Deep Manifest description as in such case it will become Deep Manifest leftovers with Future Manifest description.
 
 Also you can see, that 'manifest' repository is on 'test' branch currently and also in Deep Manifest and in Future Manifest as well. Thus we may ignore red warning "(excepted: master)" as 'manifest' repository will going to change to 'test' brnoanch anyway.
 
