@@ -54,4 +54,21 @@ If not disabled, Manifest repository will be marked in `tsrc status` command by 
 Using new considerations, we can introduce new set-out of status table like:
 ![status_table](https://github.com/lomnido/tsrc/assets/135008914/1d12c57e-c228-48e6-b082-76d8fb302bdb)
 
+Previous `tsrc status` only display fields with green background from only the first line. All other options are newly implemented.
 
+Legend:
+* Fields with green background are related to current Workspace repositories.
+* Fields with purple background are related to Deep Manifest or Manifest itself alone.
+* Fields with cyan background are related to Future Manifest
+* Fields with white background are empty, but still the explanation or description can be interesting.
+
+#### Simple example
+
+Here is simple example how can it look like with almost all new features like Deep Manifest, Future Manifest and Manifest Marker at the same time:
+![tsrc_status__almost_all_1](https://github.com/lomnido/tsrc/assets/135008914/ca777acd-64cb-4eb8-bebf-e701f481c0fd)
+
+Here we can see 'repo-other-4' being in Deep Manifest, but it also is in the Future Manifest. While 'repo-other-5' is in Future Manifest, but not in Deep Manifest.
+
+Also you can see, that 'manifest' repository is on 'test' branch currently and also in Deep Manifest and in Future Manifest as well. Thus we may ignore red warning "(excepted: master)" as 'manifest' repository will going to change to 'test' branch anyway.
+
+Future Manifest description with '( master << ::: )' means that previously there was no such repository, but after the `tsrc sync` (without any limiting options) there will be on the branch of 'master'.
