@@ -62,6 +62,8 @@ Legend:
 * Fields with cyan background are related to Future Manifest
 * Fields with white background are empty, but still the explanation or description can be interesting.
 
+This table is adhering colors as much as possible, while reasonably aggregating common states and options.
+
 #### Simple example
 
 Here is simple example how can it look like with almost all new features like Deep Manifest, Future Manifest and Manifest Marker at the same time:
