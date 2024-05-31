@@ -53,3 +53,4 @@ If not disabled, Manifest repository will be marked in `tsrc status` command by 
 
 Using new considerations, we can introduce new set-out of status table like:
 
+![status_table](https://github.com/lomnido/tsrc/assets/135008914/538c6bdb-d55c-4ddb-bfe9-bc571ff1e4c4)
