@@ -90,3 +90,7 @@ One more thing to show here is that Deep Manifest block is always grouped togeth
 
 * '--no-update-config': when new version/branch of Manifest does not have same Groups defined, it can cause a problem. Thus by default such Groups are updated to config. Using this option such operation will be disabled, so you can expect error if there is some problem with Groups. This option only takes effect when '--no-update-manifest' is not provided.
 * '--ignore-missing-groups': when there are some Groups provided with '--groups' and some (if not all) are not found in new version/branch of Manifest, it gets silently ignored and synchronization will try to complete simply without them.
+
+### Added config file item
+
+* 'manifest_branch_0': in conjunction with 'manifest_branch' is used to detect the state when we are in process of Manifest branch change. When there is old Workspace config that does not have such item, it gets set to same value as 'manifest_branch'. Thus no breaking changes will be introduced.
