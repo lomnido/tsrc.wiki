@@ -39,7 +39,7 @@ If not disabled, Future Manifest will only comes to consideration when we have c
 
 #### Leftovers
 
-Ahhh, and what about repository records that does not correspond to those currently in the Workspace? Yes, it will be displayed. We call them leftovers. Deep Manifest can have leftovers as well as Future Manifest can have them too.
+Ah, and what about records that does not correspond to those currently in the Workspace? Yes, they will be displayed too. We call them leftovers. Deep Manifest can have leftovers as well as Future Manifest.
 
 Deep Manifest's leftovers are displayed by purple color and (if there are some they) only comes after current the Workspace repositories.
 
@@ -74,3 +74,5 @@ Here we can see 'repo-other-4' being in Deep Manifest, but it also is in the Fut
 Also you can see, that 'manifest' repository is on 'test' branch currently and also in Deep Manifest and in Future Manifest as well. Thus we may ignore red warning "(excepted: master)" as 'manifest' repository will going to change to 'test' branch anyway.
 
 Future Manifest description with '( master << ::: )' means that previously there was no such repository, but after the `tsrc sync` (without any limiting options) there will be on the branch of 'master'.
+
+One more thing to show here is that Deep Manifest block is always grouped together. This is not accident, this is intentional so that it still has a feel like real block. 
