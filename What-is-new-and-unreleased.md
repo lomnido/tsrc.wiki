@@ -52,7 +52,7 @@ If not disabled, Manifest repository will be marked in `tsrc status` command by 
 ### New `tsrc status`
 
 Using new considerations, we can introduce new set-out of status table like:
-![status_table__LM_DM_FM](https://github.com/lomnido/tsrc/assets/135008914/43c2f83f-34d9-494a-82ef-903149e466b0)
+![status_table__LM_DM_FM_GD](https://github.com/lomnido/tsrc/assets/135008914/b415d4ce-0c96-4f1d-bc09-9a42209d43db)
 
 Previous `tsrc status` only display fields with green background from only the first line. All other options are newly implemented.
 
